@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Визначення ймовірності народження дівчат у сім’ї</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Визначення ймовірності народження дівчат у сім’ї</h1>
+
+    <p>
+        Введіть кількість дітей у сім’ї.
+    </p>
+
+    <input type="number" id="children" placeholder="Наприклад: 5">
+
+    <p>
+        Введіть ймовірність народження дівчинки у відсотках.
+    </p>
+
+    <input type="number" step="0.01" id="probability" placeholder="Наприклад:49">
+
+    <p>
+        Оберіть необхідне обчислення:
+    </p>
+
+    <button onclick="calculateExactlyTwo()">
+        А — серед дітей ЛИШЕ дві дівчинки
+    </button>
+
+    <button onclick="calculateNoMoreThanTwo()">
+        Б — серед дітей НЕ більше двох дівчат
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
